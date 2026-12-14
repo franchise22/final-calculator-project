@@ -11,7 +11,9 @@ class CalculationRequest(BaseModel):
         "add",
         "subtract",
         "multiply",
-        "divide"
+        "divide",
+        "power",
+        "modulus"
     ]
 
 

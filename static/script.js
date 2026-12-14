@@ -30,6 +30,10 @@ form.addEventListener("submit", async function (event) {
     if (operation === "divide" && operand2 === 0) {
         error.textContent = "Cannot divide by zero.";
         return;
+         }
+    if (operation === "modulus" && operand2 === 0) {
+    error.textContent = "Cannot perform modulus by zero.";
+    return;
     }
 
     try {

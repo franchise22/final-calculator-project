@@ -18,6 +18,21 @@ def calculate(a, b, operation):
 
         result = a / b
 
+    elif operation == "power":
+
+        try:
+            result = math.pow(a, b)
+
+        except (ValueError, OverflowError):
+            raise ValueError("Invalid exponentiation.")
+
+    elif operation == "modulus":
+
+        if b == 0:
+            raise ValueError("Cannot perform modulus by zero.")
+
+        result = a % b
+
     else:
         raise ValueError("Invalid operation.")
 
